@@ -92,3 +92,11 @@ referenced by every project here via the standard `pico_sdk_import.cmake`
 mechanism, not vendored into this repo. Point `PICO_SDK_PATH` at your own clone
 of [raspberrypi/pico-sdk](https://github.com/raspberrypi/pico-sdk) to build any
 project here.
+
+## Related projects
+
+More from [tarelerulz](https://github.com/tarelerulz) (offline speech and AI on the Raspberry Pi 400):
+
+- [universal_build_pico](https://github.com/tarelerulz/universal_build_pico): bare-metal RP2040 assembly blink with its own boot2 and build
+- [pi400-ai-notes](https://github.com/tarelerulz/pi400-ai-notes): measured results for local speech, text-to-speech and LLMs on a Pi 400
+- [oido](https://github.com/tarelerulz/oido): offline speech-to-text for the Raspberry Pi 400 and Android phones
